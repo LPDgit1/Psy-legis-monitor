@@ -4,11 +4,29 @@
   "source": "dati.camera.it",
   "endpoint_url": "https://dati.camera.it/sparql",
   "legislature_uri": "http://dati.camera.it/ocd/legislatura.rdf/repubblica_19",
-  "generated_at": "2026-11-27T15:07:21.241998Z",
+  "generated_at": "2026-11-28T14:14:14.728090Z",
   "result_count": 200,
-  "newest_identifier": "3199",
+  "newest_identifier": "3202",
   "newest_date": "20261126",
   "rows": [
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3202",
+      "title": "CIOCCHETTI: \"Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche\" (3202)",
+      "date": "20261126",
+      "identifier": "3202"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3201",
+      "title": "BONELLI ed altri: \"Divieto generale dell’attività venatoria e disposizioni per la tutela delle specie <i>Canis lupus</i> e <i>Ursus arctos</i>\" (3201)",
+      "date": "20261126",
+      "identifier": "3201"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3200",
+      "title": "L'ABBATE: \"Disposizioni per la salvaguardia, il recupero e la valorizzazione delle <i>cummerse</i> di Locorotondo e delle analoghe tipologie architettoniche tradizionali della Valle d’Itria\" (3200)",
+      "date": "20261126",
+      "identifier": "3200"
+    },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3199",
       "title": "S. 2065. - \"Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell’ex ILVA e dell’indotto e per il rilancio industriale del territorio\"<i>(approvato dal Senato)</i> (3199)",
@@ -1190,24 +1208,6 @@
       "title": "TENERINI ed altri: \"Modifiche all’articolo 26 del testo unico delle disposizioni legislative in materia di tutela e sostegno della maternità e della paternità, di cui al decreto legislativo 26 marzo 2001, n. 151, concernenti il congedo di maternità per le lavoratrici e per i lavoratori nei casi di adozione, affidamento familiare o preadottivo e collocamento temporaneo di minori\" (3011)",
       "date": "20260709",
       "identifier": "3011"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3010",
-      "title": "BENZONI: \"Modifiche al codice del consumo, di cui al decreto legislativo 6 settembre 2005, n. 206, e altre disposizioni per la tutela dei consumatori dalle variazioni contrattuali unilaterali\" (3010)",
-      "date": "20260708",
-      "identifier": "3010"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3009",
-      "title": "ONORI ed altri: \"Disposizioni di attuazione dell’articolo 2-<i>septies</i>, paragrafo 1, del regolamento (UE) n. 833/2014 del Consiglio, del 31 luglio 2014, concernente il regime sanzionatorio per il contrasto della diffusione dei contenuti della propaganda russa di guerra e l’individuazione delle autorità competenti per la sua applicazione\" (3009)",
-      "date": "20260708",
-      "identifier": "3009"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3008",
-      "title": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Modifiche all’articolo 25-<em>quater</em> del decreto-legge 23 ottobre 2018, n. 119, convertito, con modificazioni, dalla legge 17 dicembre 2018, n. 136, in materia di rafforzamento del Tavolo operativo e degli strumenti per il contrasto del caporalato e dello sfruttamento lavorativo nell’agricoltura\" (3008)",
-      "date": "20260707",
-      "identifier": "3008"
     }
   ]
 }

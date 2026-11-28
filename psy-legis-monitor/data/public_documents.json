@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T15:12:52.864394Z",
-  "fetched_document_count": 609,
-  "published_document_count": 80,
-  "high_relevance_count": 72,
+  "generated_at": "2026-11-28T14:18:24.428176Z",
+  "fetched_document_count": 648,
+  "published_document_count": 81,
+  "high_relevance_count": 73,
   "potential_relevance_count": 8,
   "published_source_count": 10,
   "published_sources": [
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 253,
+      "document_count": 270,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 37,
+      "document_count": 59,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
       "source_detail": "Regione Calabria - BURC",
       "kind": "Legge regionale",
       "date": "2026-11-26",
-      "updated_at": "2026-11-27T15:08:31.762392Z",
+      "updated_at": "2026-11-28T14:15:26.691191Z",
       "href": "https://burc.regione.calabria.it/visualizzatore-ws/download?attachedID=586890&documentiID=499755",
       "relevance": "Alta",
       "act_type": "legge",
@@ -228,7 +228,7 @@
       "source_detail": "Senato della Repubblica - dati.senato.it",
       "kind": "Disegno di legge",
       "date": "2026-11-10",
-      "updated_at": "2026-11-27T15:08:00.525845Z",
+      "updated_at": "2026-11-28T14:14:54.251584Z",
       "href": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/60602.htm",
       "relevance": "Alta",
       "act_type": "disegno_di_legge",
@@ -250,6 +250,36 @@
       }
     },
     {
+      "key": "f5d3d36c1d698134cdb3978bb2b607e2747fc3472863041676f65ba5071ac954",
+      "id": "26A05968",
+      "identifier": "26A05968",
+      "title": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 3 novembre 2026 - Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
+      "source": "Gazzetta Ufficiale",
+      "source_detail": "Gazzetta Ufficiale - Serie Generale",
+      "kind": "Atto normativo",
+      "date": "2026-11-10",
+      "updated_at": "2026-11-28T14:14:37.966094Z",
+      "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-10&atto.codiceRedazionale=26A05968&elenco30giorni=true",
+      "relevance": "Alta",
+      "act_type": "altro",
+      "topics": [
+        "Dipendenze"
+      ],
+      "summary": "Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
+      "level": "nazionale",
+      "region": "",
+      "status": "pubblicato",
+      "score": 19.8,
+      "found_terms": {
+        "sanita_welfare": [
+          "riabilitazione"
+        ],
+        "clinica_sociale": [
+          "riabilitazione"
+        ]
+      }
+    },
+    {
       "key": "5658c4c953022f7c28b5182eaee6fdc5564da269279b4491c15d2f5bc211f1cd",
       "id": "26A05817",
       "identifier": "26A05817",
@@ -258,7 +288,7 @@
       "source_detail": "Gazzetta Ufficiale - Serie Generale",
       "kind": "Atto normativo",
       "date": "2026-11-07",
-      "updated_at": "2026-11-27T15:07:40.106383Z",
+      "updated_at": "2026-11-28T14:14:35.283225Z",
       "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-07&atto.codiceRedazionale=26A05817&elenco30giorni=true",
       "relevance": "Alta",
       "act_type": "altro",
@@ -290,7 +320,7 @@
       "source_detail": "Senato della Repubblica - dati.senato.it",
       "kind": "Disegno di legge",
       "date": "2026-11-02",
-      "updated_at": "2026-11-27T15:08:00.525845Z",
+      "updated_at": "2026-11-28T14:14:54.251584Z",
       "href": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/60576.htm",
       "relevance": "Potenziale",
       "act_type": "disegno_di_legge",
@@ -1987,7 +2017,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-11-27T15:08:03.540493Z",
+      "updated_at": "2026-11-28T14:14:56.021250Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2039,7 +2069,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-11-27T15:08:03.540493Z",
+      "updated_at": "2026-11-28T14:14:56.021250Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2322,7 +2352,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-11-27T15:08:03.540493Z",
+      "updated_at": "2026-11-28T14:14:56.021250Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",
