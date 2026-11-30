@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T14:23:19.381185Z",
-  "fetched_document_count": 590,
-  "published_document_count": 81,
-  "high_relevance_count": 73,
+  "generated_at": "2026-11-30T17:01:55.680817Z",
+  "fetched_document_count": 591,
+  "published_document_count": 82,
+  "high_relevance_count": 74,
   "potential_relevance_count": 8,
   "published_source_count": 10,
   "published_sources": [
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 268,
+      "document_count": 267,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 3,
+      "document_count": 5,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
       "source_detail": "Regione Calabria - BURC",
       "kind": "Legge regionale",
       "date": "2026-11-26",
-      "updated_at": "2026-11-29T14:18:04.864359Z",
+      "updated_at": "2026-11-30T16:58:11.529647Z",
       "href": "https://burc.regione.calabria.it/visualizzatore-ws/download?attachedID=586890&documentiID=499755",
       "relevance": "Alta",
       "act_type": "legge",
@@ -228,7 +228,7 @@
       "source_detail": "Senato della Repubblica - dati.senato.it",
       "kind": "Disegno di legge",
       "date": "2026-11-10",
-      "updated_at": "2026-11-29T14:17:23.055661Z",
+      "updated_at": "2026-11-30T16:57:39.195169Z",
       "href": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/60602.htm",
       "relevance": "Alta",
       "act_type": "disegno_di_legge",
@@ -258,7 +258,7 @@
       "source_detail": "Gazzetta Ufficiale - Serie Generale",
       "kind": "Atto normativo",
       "date": "2026-11-10",
-      "updated_at": "2026-11-29T14:16:59.522841Z",
+      "updated_at": "2026-11-30T16:57:24.278679Z",
       "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-10&atto.codiceRedazionale=26A05968&elenco30giorni=true",
       "relevance": "Alta",
       "act_type": "altro",
@@ -288,7 +288,7 @@
       "source_detail": "Gazzetta Ufficiale - Serie Generale",
       "kind": "Atto normativo",
       "date": "2026-11-07",
-      "updated_at": "2026-11-29T14:16:56.158997Z",
+      "updated_at": "2026-11-30T16:57:20.714082Z",
       "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-07&atto.codiceRedazionale=26A05817&elenco30giorni=true",
       "relevance": "Alta",
       "act_type": "altro",
@@ -320,7 +320,7 @@
       "source_detail": "Senato della Repubblica - dati.senato.it",
       "kind": "Disegno di legge",
       "date": "2026-11-02",
-      "updated_at": "2026-11-29T14:17:23.055661Z",
+      "updated_at": "2026-11-30T16:57:39.195169Z",
       "href": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/60576.htm",
       "relevance": "Potenziale",
       "act_type": "disegno_di_legge",
@@ -2017,7 +2017,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-11-29T14:17:29.699392Z",
+      "updated_at": "2026-11-30T16:57:42.060310Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2069,7 +2069,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-11-29T14:17:29.699392Z",
+      "updated_at": "2026-11-30T16:57:42.060310Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2352,7 +2352,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-11-29T14:17:29.699392Z",
+      "updated_at": "2026-11-30T16:57:42.060310Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2419,6 +2419,35 @@
         "anziani_lavoro_organizzazioni": [
           "caregiver",
           "lavoro"
+        ]
+      }
+    },
+    {
+      "key": "86d2d8588e1a9b08cea458fc1b46950e3bb01bac355ac1d114bc0b9f1a0fabcb",
+      "id": "BUR-Emilia-Romagna-e6b7da04725575494540",
+      "identifier": "BUR-Emilia-Romagna-e6b7da04725575494540",
+      "title": "deliberazione di Giunta regionale n.",
+      "source": "Regione Emilia-Romagna - BURERT",
+      "source_detail": "Regione Emilia-Romagna - BURERT",
+      "kind": "DGR / delibera regionale",
+      "date": "",
+      "updated_at": "2026-11-30T16:58:30.307799Z",
+      "href": "https://bur.regione.emilia-romagna.it/area-bollettini/n-309-del-30-11-2026-parte-terza/bollettino_view/++widget++form.widgets.pdf_firmato/@@download",
+      "relevance": "Alta",
+      "act_type": "dgr",
+      "topics": [
+        "Professione psicologica",
+        "Welfare e servizi",
+        "Competenze professionali"
+      ],
+      "summary": "2416/2008 e s.m.i., la regolarità del presente atto; determina 1) di approvare, in via definitiva, le graduatorie regionali per gli specialisti ambulatoriali interni, veterinari ed altre professionalità sanitarie (biologi, chimici, psicologi) per la Regione Emilia-Romagna valevoli per l’anno 2027, redatte secondo i criteri di cui all’art.19 e dagli allegati 1 e 2 dell’Accordo Collettivo Nazionale per la disciplina d...",
+      "level": "regionale",
+      "region": "Emilia-Romagna",
+      "status": "pubblicato",
+      "score": 18.0,
+      "found_terms": {
+        "professione_diretta": [
+          "psicologi"
         ]
       }
     },
