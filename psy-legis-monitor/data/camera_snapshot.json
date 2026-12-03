@@ -4,11 +4,47 @@
   "source": "dati.camera.it",
   "endpoint_url": "https://dati.camera.it/sparql",
   "legislature_uri": "http://dati.camera.it/ocd/legislatura.rdf/repubblica_19",
-  "generated_at": "2026-11-30T16:57:06.363694Z",
+  "generated_at": "2026-12-03T05:03:57.736107Z",
   "result_count": 200,
-  "newest_identifier": "3202",
-  "newest_date": "20261126",
+  "newest_identifier": "3208",
+  "newest_date": "20261130",
   "rows": [
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3208",
+      "title": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l’interoperabilità dei relativi dati\" (3208)",
+      "date": "20261130",
+      "identifier": "3208"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3207",
+      "title": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa\" (3207)",
+      "date": "20261130",
+      "identifier": "3207"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3206",
+      "title": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti\" (3206)",
+      "date": "20261130",
+      "identifier": "3206"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3205",
+      "title": "CECCHETTI: \"Abrogazione del comma 7 dell’articolo 5 del decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, e disposizioni concernenti il valore nominale dei buoni pasto attribuiti al personale delle amministrazioni pubbliche\" (3205)",
+      "date": "20261130",
+      "identifier": "3205"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3204",
+      "title": "AMATO ed altri: \"Disciplina del diritto alla pensione di reversibilità in favore del convivente di fatto superstite\" (3204)",
+      "date": "20261130",
+      "identifier": "3204"
+    },
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3203",
+      "title": "\"Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche\" (3203)",
+      "date": "20261130",
+      "identifier": "3203"
+    },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3202",
       "title": "CIOCCHETTI: \"Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche\" (3202)",
@@ -335,7 +371,7 @@
     },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3153",
-      "title": "RUFFINO: \"Modifiche al decreto legislativo 28 febbraio 2021, n. 36, in materia di attività sportiva delle persone con disabilità e di pari opportunità di accesso degli atleti con disabilità intellettive e del neurosviluppo ai gruppi sportivi militari e dei corpi civili dello Stato\" (3153)",
+      "title": "RUFFINO ed altri: \"Modifiche al decreto legislativo 28 febbraio 2021, n. 36, in materia di attività sportiva delle persone con disabilità e di pari opportunità di accesso degli atleti con disabilità intellettive e del neurosviluppo ai gruppi sportivi militari e dei corpi civili dello Stato\" (3153)",
       "date": "20261020",
       "identifier": "3153"
     },
@@ -503,7 +539,7 @@
     },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3125",
-      "title": "COPPO e CERRETO: \"Disposizioni concernenti l’impiego di sistemi di intelligenza artificiale per la prevenzione dei rischi e la tutela della salute e della sicurezza nei luoghi di lavoro\" (3125)",
+      "title": "COPPO ed altri: \"Disposizioni concernenti l’impiego di sistemi di intelligenza artificiale per la prevenzione dei rischi e la tutela della salute e della sicurezza nei luoghi di lavoro\" (3125)",
       "date": "20261002",
       "identifier": "3125"
     },
@@ -611,7 +647,7 @@
     },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3107",
-      "title": "GIRELLI: \"Istituzione della Giornata nazionale per l’informazione sulla demenza frontotemporale nonché disposizioni per promuovere la diagnosi della malattia, l’assistenza delle persone che ne sono affette e il sostegno dei familiari che ne prendono cura\" (3107)",
+      "title": "GIRELLI: \"Istituzione della Giornata nazionale per l’informazione sulla demenza frontotemporale nonché disposizioni per promuovere la diagnosi della malattia, l’assistenza delle persone che ne sono affette e il sostegno dei familiari che se ne prendono cura\" (3107)",
       "date": "20260917",
       "identifier": "3107"
     },
@@ -695,7 +731,7 @@
     },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3094",
-      "title": "SIMIANI: \"Modifiche all’articolo 2 della legge 23 dicembre 2009, n. 191, e all’articolo 17 del testo unico delle leggi sull'ordinamento degli enti locali, di cui al decreto legislativo 18 agosto 2000, n. 267, in materia di circoscrizioni di decentramento comunale nei comuni capoluogo di provincia\" (3094)",
+      "title": "SIMIANI e LAI: \"Modifiche all’articolo 2 della legge 23 dicembre 2009, n. 191, e all’articolo 17 del testo unico delle leggi sull'ordinamento degli enti locali, di cui al decreto legislativo 18 agosto 2000, n. 267, in materia di circoscrizioni di decentramento comunale nei comuni capoluogo di provincia\" (3094)",
       "date": "20260908",
       "identifier": "3094"
     },
@@ -1172,42 +1208,6 @@
       "title": "L'ABBATE: \"Disposizioni per il riconoscimento automatico delle prestazioni assistenziali di invalidità civile e disabilità in favore delle persone affette da mesotelioma maligno\" (3017)",
       "date": "20260713",
       "identifier": "3017"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3016",
-      "title": "GEBHARD: \"Disposizioni concernenti il divieto di fruizione dei servizi di reti sociali telematiche da parte dei minori di quindici anni e l’obbligo di verifica dell’età degli utenti, nonché modifica all’articolo 2-<i>quinquies</i> del codice di cui al decreto legislativo 30 giugno 2003, n. 196, in materia di consenso del minore al trattamento dei propri dati personali\" (3016)",
-      "date": "20260710",
-      "identifier": "3016"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3015",
-      "title": "LUPI: \"Disposizioni concernenti la promozione della comunità educante per l’organizzazione di attività extrascolastiche e di partecipazione civica rivolte ai giovani\" (3015)",
-      "date": "20260709",
-      "identifier": "3015"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3014",
-      "title": "LUPI: \"Disposizioni per il rafforzamento dell’autonomia amministrativa del comune e della città metropolitana di Milano\" (3014)",
-      "date": "20260709",
-      "identifier": "3014"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3013",
-      "title": "RAFFA ed altri: \"Modifiche al testo unico di cui al decreto legislativo 26 marzo 2001, n. 151, e al decreto legislativo 15 giugno 2015, n. 81, in materia di proroga del termine dei contratti di lavoro a tempo determinato in caso di maternità\" (3013)",
-      "date": "20260709",
-      "identifier": "3013"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3012",
-      "title": "BIGNAMI ed altri: \"Disposizioni concernenti il rimpatrio dei cittadini di Stati non appartenenti all’Unione europea condannati in Italia e modifiche alla legge 5 febbraio 1992, n. 91, in materia di revoca della cittadinanza\" (3012)",
-      "date": "20260709",
-      "identifier": "3012"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3011",
-      "title": "TENERINI ed altri: \"Modifiche all’articolo 26 del testo unico delle disposizioni legislative in materia di tutela e sostegno della maternità e della paternità, di cui al decreto legislativo 26 marzo 2001, n. 151, concernenti il congedo di maternità per le lavoratrici e per i lavoratori nei casi di adozione, affidamento familiare o preadottivo e collocamento temporaneo di minori\" (3011)",
-      "date": "20260709",
-      "identifier": "3011"
     }
   ]
 }
