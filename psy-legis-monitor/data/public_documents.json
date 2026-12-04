@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T05:10:18.049693Z",
-  "fetched_document_count": 616,
+  "generated_at": "2026-12-04T06:06:09.499456Z",
+  "fetched_document_count": 556,
   "published_document_count": 81,
   "high_relevance_count": 73,
   "potential_relevance_count": 8,
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 255,
+      "document_count": 259,
       "error": ""
     },
     {
@@ -40,7 +40,7 @@
     {
       "source": "Normattiva",
       "status": "ok",
-      "document_count": 12,
+      "document_count": 11,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 45,
+      "document_count": 4,
       "error": ""
     },
     {
@@ -75,9 +75,9 @@
     },
     {
       "source": "Pagine istituzionali",
-      "status": "ok",
-      "document_count": 22,
-      "error": ""
+      "status": "error",
+      "document_count": 0,
+      "error": "timed out"
     }
   ],
   "documents": [
@@ -195,7 +195,7 @@
       "source_detail": "Senato della Repubblica - dati.senato.it",
       "kind": "Disegno di legge",
       "date": "2026-11-10",
-      "updated_at": "2026-12-03T05:04:51.512487Z",
+      "updated_at": "2026-12-04T05:59:35.024821Z",
       "href": "https://www.senato.it/leg/19/BGT/Schede/Ddliter/60602.htm",
       "relevance": "Alta",
       "act_type": "disegno_di_legge",
@@ -225,7 +225,7 @@
       "source_detail": "Gazzetta Ufficiale - Serie Generale",
       "kind": "Atto normativo",
       "date": "2026-11-10",
-      "updated_at": "2026-12-03T05:04:18.017473Z",
+      "updated_at": "2026-12-04T05:59:01.842276Z",
       "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-10&atto.codiceRedazionale=26A05968&elenco30giorni=true",
       "relevance": "Alta",
       "act_type": "altro",
@@ -255,7 +255,7 @@
       "source_detail": "Gazzetta Ufficiale - Serie Generale",
       "kind": "Atto normativo",
       "date": "2026-11-07",
-      "updated_at": "2026-12-03T05:04:13.769800Z",
+      "updated_at": "2026-12-04T05:58:56.415041Z",
       "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-07&atto.codiceRedazionale=26A05817&elenco30giorni=true",
       "relevance": "Alta",
       "act_type": "altro",
@@ -1984,7 +1984,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-12-03T05:04:55.202703Z",
+      "updated_at": "2026-12-04T05:59:37.997671Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2036,7 +2036,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-12-03T05:04:55.202703Z",
+      "updated_at": "2026-12-04T05:59:37.997671Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2319,7 +2319,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-12-03T05:04:55.202703Z",
+      "updated_at": "2026-12-04T05:59:37.997671Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",

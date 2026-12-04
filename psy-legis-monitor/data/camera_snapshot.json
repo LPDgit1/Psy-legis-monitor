@@ -4,11 +4,17 @@
   "source": "dati.camera.it",
   "endpoint_url": "https://dati.camera.it/sparql",
   "legislature_uri": "http://dati.camera.it/ocd/legislatura.rdf/repubblica_19",
-  "generated_at": "2026-12-03T05:03:57.736107Z",
+  "generated_at": "2026-12-04T05:58:43.009804Z",
   "result_count": 200,
-  "newest_identifier": "3208",
-  "newest_date": "20261130",
+  "newest_identifier": "3209",
+  "newest_date": "20261201",
   "rows": [
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3209",
+      "title": "DEIDDA ed altri: \"Disposizioni per il riconoscimento professionale, l’autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza» \" (3209)",
+      "date": "20261201",
+      "identifier": "3209"
+    },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3208",
       "title": "CONSIGLIO NAZIONALE DELL'ECONOMIA E DEL LAVORO: \"Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l’interoperabilità dei relativi dati\" (3208)",
@@ -1202,12 +1208,6 @@
       "title": "CECCHETTI ed altri: \"Modifiche all’articolo 1129 del codice civile, concernenti l’obbligo di assicurazione per l’assunzione dell’incarico di amministratore di condominio, e introduzione del capo V-<i>bis </i>del titolo XVII del codice delle assicurazioni private, di cui al decreto legislativo 7 settembre 2005, n. 209, in materia di istituzione di un fondo di garanzia per l’indennizzo dei danni cagionati nell’esercizio dell’attività di amministrazione condominiale\" (3018)",
       "date": "20260713",
       "identifier": "3018"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3017",
-      "title": "L'ABBATE: \"Disposizioni per il riconoscimento automatico delle prestazioni assistenziali di invalidità civile e disabilità in favore delle persone affette da mesotelioma maligno\" (3017)",
-      "date": "20260713",
-      "identifier": "3017"
     }
   ]
 }
