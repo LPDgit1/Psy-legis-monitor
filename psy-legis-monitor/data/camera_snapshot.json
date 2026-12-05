@@ -4,11 +4,17 @@
   "source": "dati.camera.it",
   "endpoint_url": "https://dati.camera.it/sparql",
   "legislature_uri": "http://dati.camera.it/ocd/legislatura.rdf/repubblica_19",
-  "generated_at": "2026-12-04T05:58:43.009804Z",
+  "generated_at": "2026-12-05T14:23:40.970148Z",
   "result_count": 200,
-  "newest_identifier": "3209",
-  "newest_date": "20261201",
+  "newest_identifier": "3210",
+  "newest_date": "20261202",
   "rows": [
+    {
+      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3210",
+      "title": "CIOCCHETTI: \"Istituzione del responsabile per l’inclusione, l’accessibilità e la non discriminazione presso le imprese\" (3210)",
+      "date": "20261202",
+      "identifier": "3210"
+    },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3209",
       "title": "DEIDDA ed altri: \"Disposizioni per il riconoscimento professionale, l’autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza» \" (3209)",
@@ -1025,7 +1031,7 @@
     },
     {
       "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3046",
-      "title": "ZARATTI: \"Introduzione del divieto di erogazione di benefìci, agevolazioni o altre utilità mediante l’impiego di risorse pubbliche in favore di soggetti responsabili di gravi violazioni del diritto internazionale o ad essi direttamente collegati\" (3046)",
+      "title": "ZARATTI ed altri: \"Introduzione del divieto di erogazione di benefìci, agevolazioni o altre utilità mediante l’impiego di risorse pubbliche in favore di soggetti responsabili di gravi violazioni del diritto internazionale o ad essi direttamente collegati\" (3046)",
       "date": "20260727",
       "identifier": "3046"
     },
@@ -1202,12 +1208,6 @@
       "title": "AMBROSI: \"Disposizioni concernenti la riserva di quote generazionali in favore di giovani nella composizione degli organi di amministrazione e controllo delle società a partecipazione pubblica\" (3019)",
       "date": "20260714",
       "identifier": "3019"
-    },
-    {
-      "atto": "http://dati.camera.it/ocd/attocamera.rdf/ac19_3018",
-      "title": "CECCHETTI ed altri: \"Modifiche all’articolo 1129 del codice civile, concernenti l’obbligo di assicurazione per l’assunzione dell’incarico di amministratore di condominio, e introduzione del capo V-<i>bis </i>del titolo XVII del codice delle assicurazioni private, di cui al decreto legislativo 7 settembre 2005, n. 209, in materia di istituzione di un fondo di garanzia per l’indennizzo dei danni cagionati nell’esercizio dell’attività di amministrazione condominiale\" (3018)",
-      "date": "20260713",
-      "identifier": "3018"
     }
   ]
 }
