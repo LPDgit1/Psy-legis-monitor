@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T14:32:29.104041Z",
-  "fetched_document_count": 622,
+  "generated_at": "2026-12-07T17:08:24.779780Z",
+  "fetched_document_count": 606,
   "published_document_count": 81,
   "high_relevance_count": 73,
   "potential_relevance_count": 8,
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 263,
+      "document_count": 245,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 43,
+      "document_count": 45,
       "error": ""
     },
     {
@@ -187,6 +187,36 @@
       }
     },
     {
+      "key": "f5d3d36c1d698134cdb3978bb2b607e2747fc3472863041676f65ba5071ac954",
+      "id": "26A05968",
+      "identifier": "26A05968",
+      "title": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 3 novembre 2026 - Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
+      "source": "Gazzetta Ufficiale",
+      "source_detail": "Gazzetta Ufficiale - Serie Generale",
+      "kind": "Atto normativo",
+      "date": "2026-11-10",
+      "updated_at": "2026-12-07T17:02:25.784853Z",
+      "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-10&atto.codiceRedazionale=26A05968&elenco30giorni=true",
+      "relevance": "Alta",
+      "act_type": "altro",
+      "topics": [
+        "Dipendenze"
+      ],
+      "summary": "Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
+      "level": "nazionale",
+      "region": "",
+      "status": "pubblicato",
+      "score": 19.8,
+      "found_terms": {
+        "sanita_welfare": [
+          "riabilitazione"
+        ],
+        "clinica_sociale": [
+          "riabilitazione"
+        ]
+      }
+    },
+    {
       "key": "9ccbd8e6278696d6295d05fe127deb3ca68fc48a1944e98b54959abd477a7111",
       "id": "S.2093",
       "identifier": "S.2093",
@@ -213,36 +243,6 @@
         ],
         "clinica_sociale": [
           "emergenza"
-        ]
-      }
-    },
-    {
-      "key": "f5d3d36c1d698134cdb3978bb2b607e2747fc3472863041676f65ba5071ac954",
-      "id": "26A05968",
-      "identifier": "26A05968",
-      "title": "DECRETO DEL PRESIDENTE DEL CONSIGLIO DEI MINISTRI 3 novembre 2026 - Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
-      "source": "Gazzetta Ufficiale",
-      "source_detail": "Gazzetta Ufficiale - Serie Generale",
-      "kind": "Atto normativo",
-      "date": "2026-11-10",
-      "updated_at": "2026-12-06T14:26:52.708619Z",
-      "href": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-11-10&atto.codiceRedazionale=26A05968&elenco30giorni=true",
-      "relevance": "Alta",
-      "act_type": "altro",
-      "topics": [
-        "Dipendenze"
-      ],
-      "summary": "Istituzione della commissione centrale per l’elaborazione delle linee guida in materia di accertamento dei presupposti per accedere alla detenzione domiciliare di cui all’articolo 94-ter del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, prevenzione, cura e riabilitazione dei relativi stati di tossicodipendenza, di cui al decreto del Presidente della Repubblica 9 ottobre 1990, n. 309. (26A05968) Pag. 5",
-      "level": "nazionale",
-      "region": "",
-      "status": "pubblicato",
-      "score": 19.8,
-      "found_terms": {
-        "sanita_welfare": [
-          "riabilitazione"
-        ],
-        "clinica_sociale": [
-          "riabilitazione"
         ]
       }
     },
@@ -1984,7 +1984,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-12-06T14:27:31.704967Z",
+      "updated_at": "2026-12-07T17:02:53.582387Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2036,7 +2036,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-12-06T14:27:31.704967Z",
+      "updated_at": "2026-12-07T17:02:53.582387Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2319,7 +2319,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-12-06T14:27:31.704967Z",
+      "updated_at": "2026-12-07T17:02:53.582387Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",
