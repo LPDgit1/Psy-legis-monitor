@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T19:06:16.843962Z",
+  "generated_at": "2026-12-10T21:00:27.825290Z",
   "fetched_document_count": 613,
   "published_document_count": 82,
   "high_relevance_count": 74,
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 245,
+      "document_count": 243,
       "error": ""
     },
     {
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 52,
+      "document_count": 54,
       "error": ""
     },
     {
@@ -90,7 +90,7 @@
       "source_detail": "Regione Calabria - BURC",
       "kind": "Legge regionale",
       "date": "2026-12-04",
-      "updated_at": "2026-12-09T19:01:29.832356Z",
+      "updated_at": "2026-12-10T20:56:20.620417Z",
       "href": "https://burc.regione.calabria.it/visualizzatore-ws/download?attachedID=588112&documentiID=500759",
       "relevance": "Alta",
       "act_type": "legge",
@@ -2017,7 +2017,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-12-09T19:00:48.427360Z",
+      "updated_at": "2026-12-10T20:55:51.417778Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2069,7 +2069,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-12-09T19:00:48.427360Z",
+      "updated_at": "2026-12-10T20:55:51.417778Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2352,7 +2352,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-12-09T19:00:48.427360Z",
+      "updated_at": "2026-12-10T20:55:51.417778Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",
