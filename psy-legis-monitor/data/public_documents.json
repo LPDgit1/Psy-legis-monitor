@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T21:00:27.825290Z",
-  "fetched_document_count": 613,
+  "generated_at": "2026-12-11T22:04:13.448623Z",
+  "fetched_document_count": 543,
   "published_document_count": 82,
   "high_relevance_count": 74,
   "potential_relevance_count": 8,
@@ -22,7 +22,7 @@
     {
       "source": "Gazzetta Ufficiale",
       "status": "ok",
-      "document_count": 243,
+      "document_count": 246,
       "error": ""
     },
     {
@@ -33,15 +33,15 @@
     },
     {
       "source": "Senato",
-      "status": "ok",
-      "document_count": 60,
-      "error": ""
+      "status": "error",
+      "document_count": 0,
+      "error": "Client error '403 Forbidden' for url 'https://dati.senato.it/sparql?query=PREFIX+osr%3A+%3Chttp%3A%2F%2Fdati.senato.it%2Fosr%2F%3E%0A%0ASELECT+DISTINCT+%3Fddl+%3FidFase+%3Framo+%3Flegislatura+%3FnumeroFase+%3Ftitolo+%3FtitoloBreve%0A++++++++++++++++%3Fnatura+%3Fstato+%3FdataStato+%3FdataPresentazione%0A++++++++++++++++%3FpresentatoTrasmesso+%3FtestoPresentato+%3FtestoApprovato+WHERE+%7B%0A++%3Fddl+a+osr%3ADdl.%0A++%3Fddl+osr%3AidFase+%3FidFase.%0A++%3Fddl+osr%3AstatoDdl+%3Fstato.%0A++%3Fddl+osr%"
     },
     {
       "source": "Normattiva",
-      "status": "ok",
-      "document_count": 11,
-      "error": ""
+      "status": "error",
+      "document_count": 0,
+      "error": "Client error '403 Forbidden' for url 'https://www.parlamento.it/leg/ldl_new/v3/sldlelencoddlappnonpub.htm'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "Ministero Salute",
@@ -64,7 +64,7 @@
     {
       "source": "BUR regionali",
       "status": "ok",
-      "document_count": 54,
+      "document_count": 52,
       "error": ""
     },
     {
@@ -2017,7 +2017,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-31",
-      "updated_at": "2026-12-10T20:55:51.417778Z",
+      "updated_at": "2026-12-11T22:00:08.761516Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114354",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2069,7 +2069,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2026-07-23",
-      "updated_at": "2026-12-10T20:55:51.417778Z",
+      "updated_at": "2026-12-11T22:00:08.761516Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114499",
       "relevance": "Alta",
       "act_type": "altro",
@@ -2352,7 +2352,7 @@
       "source_detail": "Ministero della Salute - Trova Norme Salute",
       "kind": "Atto normativo",
       "date": "2025-07-10",
-      "updated_at": "2026-12-10T20:55:51.417778Z",
+      "updated_at": "2026-12-11T22:00:08.761516Z",
       "href": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=107174",
       "relevance": "Alta",
       "act_type": "altro",
